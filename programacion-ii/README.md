@@ -31,10 +31,17 @@ Facilitador: Oliver Díaz Ynoa · Modalidad virtual · 13 semanas · 4 módulos 
 | [semana-05](semana-05/) | Funciones | ✅ | ✅ Canva | 📄 dentro del plan | ✅ |
 | [semana-06](semana-06/) | Limpieza y transformación de datos | ✅ | ✅ Canva | ✅ | ✅ |
 | [semana-07](semana-07/) | Automatización de procesos analíticos | ✅ | ✅ Canva | ✅ | ✅ |
+| [semana-08](semana-08/) | Introducción a bases de datos y SQL (SQL Server) | ✅ | ✅ Canva | ✅ | ✅ |
+| [semana-09](semana-09/) | Consultas SQL para análisis de datos | ✅ | ✅ Canva | ✅ | ✅ |
+| [semana-10](semana-10/) | Integración Python y SQL | ✅ | ✅ Canva | ✅ | ✅ |
+| [semana-11](semana-11/) | Análisis exploratorio de datos | ✅ | ✅ Canva | ✅ | ✅ |
+| [proyecto-final](proyecto-final/) | Proyecto integrador (semanas 12 y 13): retención de clientes en TelcoRD | ✅ enunciado y rúbrica | — | ✅ plantilla | — |
 
 ✅ listo · ⚠️ incompleto · 📄 existe pero no como archivo aparte · — falta
 
 **Desfase con el cronograma oficial.** Lo dado en clase va una semana detrás del cronograma: estructuras de control se dio en la semana 3 (oficial: 2) y funciones en la semana 5 (oficial: 4). Estructuras de datos (oficial: 3) y lectura/exploración de archivos (oficial: 5) no tienen material propio. Para no dejar ese hueco, el Bloque 1 de la semana 6 incluye cargar y diagnosticar un CSV con pandas. Desde la semana 6 el material sigue el cronograma oficial.
+
+**Base de datos del curso.** Desde la semana 8 se trabaja con SQL Server y la base TelcoRD ([`semana-08/datos/crear_base_TelcoRD.sql`](semana-08/datos/crear_base_TelcoRD.sql)). Los resultados de las consultas mostrados en planes y presentaciones se verificaron ejecutando el mismo T-SQL, traducido automáticamente, sobre una copia idéntica de los datos (`herramientas/telcord_sql.py`). Conviene correr el script y las consultas una vez en SSMS antes de la clase.
 
 ## Evaluaciones aplicadas
 

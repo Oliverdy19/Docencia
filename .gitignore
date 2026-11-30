@@ -1,0 +1,6 @@
+__pycache__/
+herramientas/node_modules
+herramientas/specs_*.json
+herramientas/reference.docx
+herramientas/reference.ok
+herramientas/_tmp_plan.md

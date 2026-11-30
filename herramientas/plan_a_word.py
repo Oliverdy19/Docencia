@@ -19,11 +19,21 @@ AZUL = RGBColor(0x02, 0x38, 0x77)
 
 def code_block(m):
     s = specs[m.group(1)]
-    lang = {"powershell": "powershell", "batch": "bat"}.get(s.get("lang", ""), "python")
+    if s.get("kind") == "sql" or s.get("lang") == "tsql":
+        lang = "sql"
+    else:
+        lang = {"powershell": "powershell", "batch": "bat"}.get(s.get("lang", ""), "python")
     txt = f"```{lang}\n{s['code'].rstrip()}\n```\n"
     o = outs.get(m.group(1))
-    if o:
-        txt += f"\n*Salida:*\n\n```text\n{o}\n```\n"
+    if isinstance(o, dict):  # formato nuevo: {"texto": ..., "grafico": ruta}
+        texto, grafico = o.get("texto"), o.get("grafico")
+    else:
+        texto, grafico = o, None
+    etiqueta = "*Resultado en SQL Server:*" if lang == "sql" else "*Salida:*"
+    if texto:
+        txt += f"\n{etiqueta}\n\n```text\n{texto}\n```\n"
+    if grafico:
+        txt += f"\n![]({grafico}){{width=15cm}}\n"
     return txt
 
 
