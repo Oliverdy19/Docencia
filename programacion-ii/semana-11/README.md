@@ -2,7 +2,7 @@
 
 **Enfoque:** análisis de datos · 3 horas
 
-**Presentación:** [Abrir en Canva](CANVA_11) — diseño "Programación II – Semana 11", 24 diapositivas, con el código como captura de editor y sus resultados reales.
+**Presentación:** [Abrir en Canva](https://www.canva.com/d/DHDPFtluizAhI9M) — diseño "Programación II – Semana 11", 24 diapositivas, con el código como captura de editor y sus resultados reales.
 
 ## Objetivo
 

@@ -2,7 +2,7 @@
 
 **Enfoque:** integración de herramientas · 3 horas
 
-**Presentación:** [Abrir en Canva](CANVA_10) — diseño "Programación II – Semana 10", 24 diapositivas, con el código como captura de editor y sus resultados reales.
+**Presentación:** [Abrir en Canva](https://www.canva.com/d/WDehAyO0xq_7qFn) — diseño "Programación II – Semana 10", 24 diapositivas, con el código como captura de editor y sus resultados reales.
 
 ## Objetivo
 
