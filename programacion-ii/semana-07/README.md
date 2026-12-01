@@ -1,5 +1,7 @@
 # Semana 7 — Automatización de procesos analíticos
 
+**Módulo III:** Manejo, limpieza y automatización de datasets
+
 **Enfoque:** eficiencia operativa · 3 horas
 
 **Presentación:** [Abrir en Canva](https://www.canva.com/d/IYrxnO2rfZh_FjO) — diseño "Programación II – Semana 7", 24 diapositivas, con el código como captura de editor y sus salidas reales.

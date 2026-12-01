@@ -1,5 +1,7 @@
 # Semana 3 — Estructuras de control
 
+**Módulo I:** Programación orientada al análisis de datos
+
 **Temas:** `try / except`, condicionales (`if / elif / else`), bucle `while`, bucle `for`, `range()`, `break`, `continue`.
 
 ## Materiales

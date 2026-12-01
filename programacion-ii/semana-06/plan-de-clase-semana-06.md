@@ -8,7 +8,7 @@ lang: es-DO
 
 | Elemento | Detalle |
 |---|---|
-| Módulo | 2: Datos con Python |
+| Módulo | III: Manejo, limpieza y automatización de datasets |
 | Semana | 6 de 13 |
 | Enfoque | Preparación de datos |
 | Duración | 3 horas (180 minutos), incluye receso de 10 minutos |

@@ -1,6 +1,6 @@
 # Semana X — <Tema>
 
-**Módulo N:** <nombre del módulo> · 3 horas
+**Módulo N:** <nombre del módulo, según la tabla de módulos de programacion-ii/README.md> · 3 horas
 
 **Presentación:** [Abrir en Canva](<enlace de vista>) — diseño "Programación II – Semana X", N diapositivas.
 

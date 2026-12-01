@@ -8,7 +8,7 @@ lang: es-DO
 
 | Elemento | Detalle |
 |---|---|
-| Módulo | 4: Análisis y proyecto integrador |
+| Módulo | IV: Análisis y visualización |
 | Semana | 11 de 13 |
 | Enfoque | Análisis de datos |
 | Duración | 3 horas (180 minutos), incluye receso de 10 minutos |

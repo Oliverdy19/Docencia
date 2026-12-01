@@ -1,6 +1,6 @@
 # Semana 5 — Funciones
 
-**Módulo 2:** Estructuras de datos y funciones · 3 horas
+**Módulo II:** Estructuras, funciones y procesamiento de datos · 3 horas
 
 **Presentación:** [Abrir en Canva](https://www.canva.com/d/xW0EcpEEodw6FYB) — diseño "Programación II – Semana 5", 24 diapositivas.
 

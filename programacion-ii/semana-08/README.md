@@ -1,5 +1,7 @@
 # Semana 8 — Introducción a bases de datos y SQL
 
+**Módulo III:** Manejo, limpieza y automatización de datasets
+
 **Enfoque:** datos estructurados · 3 horas
 
 **Presentación:** [Abrir en Canva](https://www.canva.com/d/yOFSx7Tx26AAq9E) — diseño "Programación II – Semana 8", 24 diapositivas, con el código como captura de editor y sus resultados reales.

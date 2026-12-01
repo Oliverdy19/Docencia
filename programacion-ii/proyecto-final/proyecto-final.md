@@ -8,7 +8,7 @@ lang: es-DO
 
 | Elemento | Detalle |
 |---|---|
-| Módulo | 4: Análisis y proyecto integrador |
+| Módulo | IV: Análisis y visualización |
 | Semanas | Se presenta en la semana 11, se desarrolla en la semana 12 y se presenta en la semana 13 |
 | Modalidad | Equipos de 2 o 3 estudiantes |
 | Caso base | **Retención de clientes en TelcoRD** (base de datos de la semana 8) |

@@ -1,5 +1,7 @@
 # Semana 9 — Consultas SQL para análisis de datos
 
+**Módulo III:** Manejo, limpieza y automatización de datasets
+
 **Enfoque:** extracción de información · 3 horas
 
 **Presentación:** [Abrir en Canva](https://www.canva.com/d/VWMaicFXRwomY24) — diseño "Programación II – Semana 9", 24 diapositivas, con el código como captura de editor y sus resultados reales.

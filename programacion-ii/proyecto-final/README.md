@@ -1,5 +1,7 @@
 # Proyecto final integrador
 
+**Módulo IV:** Análisis y visualización
+
 **Caso base:** retención de clientes en TelcoRD · equipos de 2 o 3 · se presenta en la semana 11, se desarrolla en la 12 y se expone en la 13.
 
 **Presentación:** se lanza en el cierre de la presentación de la [semana 11](../semana-11/).

@@ -8,7 +8,7 @@ lang: es-DO
 
 | Elemento | Detalle |
 |---|---|
-| Módulo | 3: Datos estructurados y SQL |
+| Módulo | III: Manejo, limpieza y automatización de datasets |
 | Semana | 10 de 13 |
 | Enfoque | Integración de herramientas |
 | Duración | 3 horas (180 minutos), incluye receso de 10 minutos |

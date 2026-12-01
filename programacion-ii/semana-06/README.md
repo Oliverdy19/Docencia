@@ -1,5 +1,7 @@
 # Semana 6 — Limpieza y transformación de datos
 
+**Módulo III:** Manejo, limpieza y automatización de datasets
+
 **Enfoque:** preparación de datos · 3 horas
 
 **Presentación:** [Abrir en Canva](https://www.canva.com/d/jSmz5aP2WDkcPxi) — diseño "Programación II – Semana 6", 24 diapositivas, con el código como captura de editor y sus salidas reales.
