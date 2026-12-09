@@ -29,6 +29,7 @@ Docencia/
 ├── README.md                 ← portada del repositorio
 ├── REGLAS.md                 ← este documento
 ├── CLAUDE.md                 ← instrucciones para la IA (las lee sola al conectarse)
+├── calidad-docente/          ← documentos de calidad del ITLA y guías de Udemy
 ├── herramientas/             ← generador de capturas de código y de planes en Word
 └── programacion-ii/
     ├── README.md             ← cronograma de las 13 semanas y estado de cada una
