@@ -40,7 +40,7 @@ Herramientas: SQL Server 2025 y SQL Server Management Studio 22 · Base de ejemp
 | [semana-02](semana-02/) | I | Consultas básicas | ✅ | ✅ [Canva](https://www.canva.com/d/4m_aBjpCrJwbdtG) | 📄 dentro del plan | — |
 | [semana-03](semana-03/) | I | Tipos de datos | ✅ | ✅ [Canva](https://www.canva.com/d/Thb-OSu78-Na-JO) | 📄 dentro del plan | — |
 | [semana-04](semana-04/) | II | JOINs | ✅ | ✅ [Canva](https://www.canva.com/d/VRuSFE04Y1pmYdf) | 📄 dentro del plan | — |
-| [semana-05](semana-05/) | II | Funciones y agrupación | — | — | — | — |
+| [semana-05](semana-05/) | II | Funciones y agrupación | — | ✅ [Canva](https://www.canva.com/d/a-u3KbPmQ7iY0qJ) | — | — |
 | [semana-06](semana-06/) | II | DML | — | — | — | — |
 | [semana-07](semana-07/) | III | Subconsultas, CTE y vistas | — | — | — | — |
 | [semana-08](semana-08/) | III | Conjuntos, APPLY y ventanas | — | — | — | — |
