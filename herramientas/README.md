@@ -29,3 +29,16 @@ python plan_a_word.py ../programacion-ii/semana-06/plan-de-clase-semana-06.md sp
 Se usa pandas 2.2 porque es la versión que tienen los estudiantes (Anaconda/Colab); con pandas 3 cambian algunas salidas (`object` aparece como `str`).
 
 **Semanas con SQL Server (8 a 11).** Este entorno no tiene SQL Server, así que las salidas se obtienen ejecutando el mismo T-SQL sobre `TelcoRD.sqlite` mediante `telcord_sql.py`. El código de conexión real (`pyodbc`, SQLAlchemy, `to_sql`) se muestra con `"run": false`. Antes de clase, conviene correr `crear_base_TelcoRD.sql` y las consultas en SSMS para confirmar.
+
+## Curso de Power BI
+
+| Script | Qué hace |
+|---|---|
+| `generar_distribuidora_rd.py` | Genera los datos ficticios del curso (Distribuidora Caribeña): Excel del modelo, CSV sucio, CSV mensuales y precios de la canasta. |
+| `contenido_power_bi.py` | Fuente única del contenido de las 14 semanas, proyectos, foros, investigaciones y evaluación. |
+| `generar_curso_power_bi.py` | Construye las presentaciones `.pptx` con la identidad ITLA (logo en `recursos/logo_itla.png`), las fichas, los planes (`.md` y `.docx` vía `plan_a_word.py`), prácticas, foros y preguntas. |
+
+```bash
+python generar_distribuidora_rd.py ../power-bi/datos
+python generar_curso_power_bi.py ../power-bi
+```
