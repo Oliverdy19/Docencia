@@ -8,19 +8,19 @@
 
 ## Ejercicios
 
-🟢 básico · 🟡 intermedio · 🟠 reto
+Cada ejercicio indica su nivel: básico, intermedio o reto.
 
-1. 🟢 **(1.5 pts)** Crea las medidas YTD, Año Anterior y Crecimiento %.
-2. 🟡 **(1.5 pts)** Construye la página Tendencias con formato condicional.
-3. 🟠 **(2 pts)** Escribe tres hallazgos sobre la estacionalidad con evidencia del tablero.
+1. **Básico** (1.5 pts). Crea las medidas YTD, Año Anterior y Crecimiento %.
+2. **Intermedio** (1.5 pts). Construye la página Tendencias con formato condicional.
+3. **Reto** (2 pts). Escribe tres hallazgos sobre la estacionalidad con evidencia del tablero.
 
 ## Rúbrica
 
 | Criterio | Pts | Excelente | Bueno | En proceso | No logrado |
 |---|---|---|---|---|---|
-| Ejercicio 1 🟢 | 1.5 | Completo y correcto (1.5) | Completo con errores menores (1.125) | Incompleto (0.75) | No entregado (0) |
-| Ejercicio 2 🟡 | 1.5 | Completo y correcto (1.5) | Completo con errores menores (1.125) | Incompleto (0.75) | No entregado (0) |
-| Ejercicio 3 🟠 | 2 | Completo y correcto (2) | Completo con errores menores (1.5) | Incompleto (1) | No entregado (0) |
+| Ejercicio 1 (básico) | 1.5 | Completo y correcto (1.5) | Completo con errores menores (1.125) | Incompleto (0.75) | No entregado (0) |
+| Ejercicio 2 (intermedio) | 1.5 | Completo y correcto (1.5) | Completo con errores menores (1.125) | Incompleto (0.75) | No entregado (0) |
+| Ejercicio 3 (reto) | 2 | Completo y correcto (2) | Completo con errores menores (1.5) | Incompleto (1) | No entregado (0) |
 
 ## Integridad académica
 

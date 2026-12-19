@@ -48,20 +48,20 @@ Un solo curso de 14 semanas en dos niveles. El contenido sale de los programas d
 
 | Semana | Plan | Presentación (.pptx) | Canva | Práctica | Foro | Preguntas |
 |---|---|---|---|---|---|---|
-| [semana-01](semana-01/) | ✅ | ✅ 24 diap. | — | ✅ | ✅ | ✅ |
-| [semana-02](semana-02/) | ✅ | ✅ 22 diap. | — | ✅ | ✅ | ✅ |
-| [semana-03](semana-03/) | ✅ | ✅ 23 diap. | — | ✅ | ✅ | ✅ |
-| [semana-04](semana-04/) | ✅ | ✅ 22 diap. | — | ✅ | ✅ | ✅ |
-| [semana-05](semana-05/) | ✅ | ✅ 22 diap. | — | ✅ | ✅ | ✅ |
-| [semana-06](semana-06/) | ✅ | ✅ 22 diap. | — | ✅ | ✅ | ✅ |
-| [semana-07](semana-07/) | ✅ | ✅ 21 diap. | — | Proyecto/parcial | ✅ | ✅ |
-| [semana-08](semana-08/) | ✅ | ✅ 22 diap. | — | ✅ | ✅ | ✅ |
-| [semana-09](semana-09/) | ✅ | ✅ 21 diap. | — | ✅ | ✅ | ✅ |
-| [semana-10](semana-10/) | ✅ | ✅ 22 diap. | — | ✅ | ✅ | ✅ |
-| [semana-11](semana-11/) | ✅ | ✅ 22 diap. | — | Proyecto/parcial | ✅ | ✅ |
-| [semana-12](semana-12/) | ✅ | ✅ 22 diap. | — | ✅ | ✅ | ✅ |
-| [semana-13](semana-13/) | ✅ | ✅ 21 diap. | — | ✅ | ✅ | ✅ |
-| [semana-14](semana-14/) | ✅ | ✅ 15 diap. | — | Proyecto/parcial | ✅ | ✅ |
+| [semana-01](semana-01/) | Listo | Lista (24 diap.) | [Semana 1](https://www.canva.com/d/FeJesP6V9ER4qGG) | Lista | Listo | Listas |
+| [semana-02](semana-02/) | Listo | Lista (22 diap.) | [Semana 2](https://www.canva.com/d/Rfk5vJoYqBgRmaa) | Lista | Listo | Listas |
+| [semana-03](semana-03/) | Listo | Lista (23 diap.) | Pendiente | Lista | Listo | Listas |
+| [semana-04](semana-04/) | Listo | Lista (22 diap.) | Pendiente | Lista | Listo | Listas |
+| [semana-05](semana-05/) | Listo | Lista (22 diap.) | Pendiente | Lista | Listo | Listas |
+| [semana-06](semana-06/) | Listo | Lista (22 diap.) | Pendiente | Lista | Listo | Listas |
+| [semana-07](semana-07/) | Listo | Lista (21 diap.) | Pendiente | Proyecto/parcial | Listo | Listas |
+| [semana-08](semana-08/) | Listo | Lista (22 diap.) | Pendiente | Lista | Listo | Listas |
+| [semana-09](semana-09/) | Listo | Lista (21 diap.) | Pendiente | Lista | Listo | Listas |
+| [semana-10](semana-10/) | Listo | Lista (22 diap.) | Pendiente | Lista | Listo | Listas |
+| [semana-11](semana-11/) | Listo | Lista (22 diap.) | Pendiente | Proyecto/parcial | Listo | Listas |
+| [semana-12](semana-12/) | Listo | Lista (22 diap.) | Pendiente | Lista | Listo | Listas |
+| [semana-13](semana-13/) | Listo | Lista (21 diap.) | Pendiente | Lista | Listo | Listas |
+| [semana-14](semana-14/) | Listo | Lista (15 diap.) | Pendiente | Proyecto/parcial | Listo | Listas |
 
 ## Recursos del curso
 

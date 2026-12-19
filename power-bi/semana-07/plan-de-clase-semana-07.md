@@ -101,9 +101,9 @@ DIVIDE ( [Ventas sin ITBIS], SUM ( Metas[Meta] ) )
 Estado Meta =
 SWITCH (
     TRUE (),
-    [Cumplimiento Meta] >= 1, "✅ Cumplida",
-    [Cumplimiento Meta] >= 0.9, "⚠️ Cerca",
-    "❌ Por debajo"
+    [Cumplimiento Meta] >= 1, "Cumplida",
+    [Cumplimiento Meta] >= 0.9, "Cerca",
+    "Por debajo"
 )
 ```
 

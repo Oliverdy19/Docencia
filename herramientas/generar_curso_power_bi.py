@@ -33,6 +33,8 @@ CLARO = RGBColor(0xF1, 0xF5, 0xFB)
 GRIS = RGBColor(0x4A, 0x4A, 0x4A)
 BLANCO = RGBColor(0xFF, 0xFF, 0xFF)
 AMBAR = RGBColor(0xF2, 0xA9, 0x00)
+# Presentaciones en Canva (plantilla ITLA), enlace de solo vista
+CANVA = {1: "[Semana 1](https://www.canva.com/d/FeJesP6V9ER4qGG)", 2: "[Semana 2](https://www.canva.com/d/Rfk5vJoYqBgRmaa)"}
 FONT = "Segoe UI"
 W, H = Inches(13.333), Inches(7.5)
 
@@ -105,7 +107,7 @@ def banda(prs, lineas, sem=None):
 
 def imagen(sl, x, y, w, h, pista):
     b = box(sl, x, y, w, h, fill=RGBColor(0xEA, 0xF0, 0xF8), line=RGBColor(0x8F, 0xAE, 0xD6), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.04)
-    text(sl, 0, 0, 0, 0, [[("📷 ESPACIO PARA IMAGEN", True, NAVY)], [(pista, False, NAVY2)]], 13,
+    text(sl, 0, 0, 0, 0, [[("ESPACIO PARA IMAGEN", True, NAVY)], [(pista, False, NAVY2)]], 13,
          align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, shape=b)
 
 
@@ -181,7 +183,7 @@ def sl_code(prs, sem, d):
             r = p.add_run(); r.text = tok; r.font.name = "Consolas"; r.font.size = Pt(size); r.font.color.rgb = c
     nb = box(sl, x, Inches(6.08), w, Inches(0.8), fill=RGBColor(0xFF, 0xF6, 0xDD), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.12)
     box(sl, x, Inches(6.08), Inches(0.09), Inches(0.8), fill=AMBAR)
-    text(sl, 0, 0, 0, 0, [[("💡 ", False, GRIS), (nota, False, GRIS)]], 14, anchor=MSO_ANCHOR.MIDDLE, shape=nb)
+    text(sl, 0, 0, 0, 0, [[(nota, False, GRIS)]], 14, anchor=MSO_ANCHOR.MIDDLE, shape=nb)
     nb.text_frame.margin_left = Inches(0.25)
     return sl
 
@@ -208,7 +210,7 @@ def sl_tabla(prs, sem, d):
     if nota:
         nb = box(sl, x, Inches(6.15), w, Inches(0.72), fill=RGBColor(0xFF, 0xF6, 0xDD), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.12)
         box(sl, x, Inches(6.15), Inches(0.09), Inches(0.72), fill=AMBAR)
-        text(sl, 0, 0, 0, 0, "💡 " + nota, 14, anchor=MSO_ANCHOR.MIDDLE, shape=nb)
+        text(sl, 0, 0, 0, 0, nota, 14, anchor=MSO_ANCHOR.MIDDLE, shape=nb)
         nb.text_frame.margin_left = Inches(0.25)
     return sl
 
@@ -240,7 +242,7 @@ def sl_comp(prs, sem, d):
         box(sl, x, Inches(1.3), w, alto, fill=CLARO, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.05)
         hb = box(sl, x, Inches(1.3), w, Inches(0.8), fill=col, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.2)
         text(sl, 0, 0, 0, 0, tt, 20, True, BLANCO, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE, shape=hb)
-        lines = [[("✔  ", True, col), (it, False, GRIS)] for it in items]
+        lines = [[(it, False, GRIS)] for it in items]
         text(sl, x + Inches(0.3), Inches(2.35), w - Inches(0.6), Inches(4.3), lines, 19, anchor=MSO_ANCHOR.TOP)
         for p in sl.shapes[-1].text_frame.paragraphs:
             p.space_after = Pt(14)
@@ -322,7 +324,7 @@ def taller_slides(prs, sem):
         text(sl, x + Inches(0.6), y, int(colw) - Inches(0.6), hh, p, 13 if cols == 2 else 15, anchor=MSO_ANCHOR.MIDDLE)
     eb = box(sl, Inches(0.7), Inches(6.0), W - Inches(1.4), Inches(0.88), fill=RGBColor(0xE6, 0xF4, 0xEA), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.12)
     box(sl, Inches(0.7), Inches(6.0), Inches(0.09), Inches(0.88), fill=RGBColor(0x2E, 0x8B, 0x57))
-    text(sl, 0, 0, 0, 0, [[("✅ Resultado esperado: ", True, RGBColor(0x1E, 0x6B, 0x3F)), (esperado, False, GRIS)]], 14, anchor=MSO_ANCHOR.MIDDLE, shape=eb)
+    text(sl, 0, 0, 0, 0, [[("Resultado esperado: ", True, RGBColor(0x1E, 0x6B, 0x3F)), (esperado, False, GRIS)]], 14, anchor=MSO_ANCHOR.MIDDLE, shape=eb)
     eb.text_frame.margin_left = Inches(0.25)
     notes(sl, "Haz el taller en vivo, paso a paso, y espera a que todos lleguen al resultado esperado antes de avanzar. "
               "Los estudiantes que terminen antes ayudan a un compañero.")
@@ -333,19 +335,19 @@ def actividades(prs, sem):
     cards = []
     if sem.get("practica"):
         t, pts, ejs = sem["practica"]
-        cards.append(("🛠️ Práctica", f"{t}\n{pts} puntos · {len(ejs)} ejercicios graduados 🟢🟡🟠\nEntrega: archivo .pbix + capturas en PDF"))
+        cards.append(("Práctica", f"{t}\n{pts} puntos · {len(ejs)} ejercicios graduados (básico, intermedio y reto)\nEntrega: archivo .pbix + capturas en PDF"))
     pr = sem.get("proyecto")
     if pr in ("pi1", "pi2"):
         P = C.PROYECTOS[pr]
-        cards.append(("🏆 Proyecto integrador", f"{P['titulo'].split('·')[1].strip()}\n{P['puntos']} puntos · presentación en clase"))
+        cards.append(("Proyecto integrador", f"{P['titulo'].split('·')[1].strip()}\n{P['puntos']} puntos · presentación en clase"))
     elif pr == "pi2_asignacion":
-        cards.append(("🏆 Proyecto Integrador II", "Asignación hoy: Observatorio de precios de la canasta básica.\nEntrega y presentación: semana 14 (20 pts)"))
+        cards.append(("Proyecto Integrador II", "Asignación hoy: Observatorio de precios de la canasta básica.\nEntrega y presentación: semana 14 (20 pts)"))
     if sem["n"] == 3:
-        cards.append(("🏆 Proyecto Integrador I", "Asignación hoy: tablero comercial de la Distribuidora Caribeña.\nPresentación: semana 7 (10 pts)"))
+        cards.append(("Proyecto Integrador I", "Asignación hoy: tablero comercial de la Distribuidora Caribeña.\nPresentación: semana 7 (10 pts)"))
     f = sem["foro"]
-    cards.append(("💬 Foro", f"{f[0]}\nAporte propio + respuesta argumentada a dos compañeros"))
+    cards.append(("Foro", f"{f[0]}\nAporte propio + respuesta argumentada a dos compañeros"))
     if sem.get("investigacion"):
-        cards.append(("🔎 Investigación", f"{sem['investigacion'][0].split('·')[1].strip()}\nPDF con fuentes en APA · 3 puntos"))
+        cards.append(("Investigación", f"{sem['investigacion'][0].split('·')[1].strip()}\nPDF con fuentes en APA · 3 puntos"))
     n = len(cards); gap = Inches(0.25); w = int((W - Inches(1.4) - gap * (n - 1)) / n)
     for i, (tt, body) in enumerate(cards):
         x = Inches(0.7) + i * (w + gap)
@@ -364,12 +366,12 @@ def cierre(prs, sem):
     sl = base(prs, sem, "Cierre: comprueba lo aprendido")
     pq = sem["preguntas"]["repaso"][:2] + sem["preguntas"]["analiza"][:1]
     box(sl, Inches(0.7), Inches(1.3), Inches(7.4), Inches(5.5), fill=CLARO, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.05)
-    text(sl, Inches(0.95), Inches(1.45), Inches(7), Inches(0.6), "❓ Preguntas rápidas", 20, True, NAVY)
+    text(sl, Inches(0.95), Inches(1.45), Inches(7), Inches(0.6), "Preguntas rápidas", 20, True, NAVY)
     text(sl, Inches(0.95), Inches(2.1), Inches(7), Inches(4.5), [[(f"{i + 1}. ", True, NAVY), (q, False, GRIS)] for i, q in enumerate(pq)], 17)
     for p in sl.shapes[-1].text_frame.paragraphs:
         p.space_after = Pt(16)
     tb = box(sl, Inches(8.35), Inches(1.3), Inches(4.3), Inches(5.5), fill=NAVY, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.05)
-    text(sl, 0, 0, 0, 0, [[("🎟️ Ticket de salida", True, AMBAR)], [("", False, BLANCO)], [(sem["ticket"], False, BLANCO)]], 18,
+    text(sl, 0, 0, 0, 0, [[("Ticket de salida", True, AMBAR)], [("", False, BLANCO)], [(sem["ticket"], False, BLANCO)]], 18,
          align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, shape=tb)
     tb.text_frame.margin_left = tb.text_frame.margin_right = Inches(0.3)
     notes(sl, "Las respuestas de las preguntas no se publican en el repositorio. El ticket se entrega en papel o en un formulario.")
@@ -450,7 +452,7 @@ def agenda_md(sem):
 def rubrica_practica(ejs):
     filas = []
     for i, (nivel, txt, pts) in enumerate(ejs, 1):
-        filas.append([f"Ejercicio {i} {nivel}", f"{pts:g}", f"Completo y correcto ({pts:g})", f"Completo con errores menores ({pts * .75:g})",
+        filas.append([f"Ejercicio {i} ({nivel.lower()})", f"{pts:g}", f"Completo y correcto ({pts:g})", f"Completo con errores menores ({pts * .75:g})",
                       f"Incompleto ({pts * .5:g})", "No entregado (0)"])
     return md_tabla(["Criterio", "Pts", "Excelente", "Bueno", "En proceso", "No logrado"], filas)
 
@@ -467,9 +469,9 @@ def escribir_semana(sem, n_slides):
         t, pts, ejs = sem["practica"]
         md = f"# {t}\n\n**Power BI · Semana {n}** · Valor: **{pts} puntos** · Entrega individual\n\n"
         md += "**Datos:** carpeta [`datos/`](../datos/) del curso.\n\n**Entrega:** archivo `S{:02d}_Apellido_Nombre.pbix` y un PDF con hoja de presentación (0.5 pts) y las capturas pedidas.\n\n".format(n)
-        md += "## Ejercicios\n\n🟢 básico · 🟡 intermedio · 🟠 reto\n\n"
+        md += "## Ejercicios\n\nCada ejercicio indica su nivel: básico, intermedio o reto.\n\n"
         for i, (lv, txt, p) in enumerate(ejs, 1):
-            md += f"{i}. {lv} **({p:g} pts)** {txt}\n"
+            md += f"{i}. **{lv}** ({p:g} pts). {txt}\n"
         md += "\n## Rúbrica\n\n" + rubrica_practica(ejs)
         md += "\n## Integridad académica\n\nEl archivo .pbix debe ser tuyo. Puedes consultar a compañeros y a la IA, pero debes poder explicar cada paso, cada relación y cada medida si el facilitador te lo pide (valores ITLA: integridad y honestidad).\n"
         (d / f"practica-semana-{n:02d}.md").write_text(md, encoding="utf-8")
@@ -628,8 +630,8 @@ def readme_curso(slides):
     md += md_tabla(["Sem.", "Nivel", "Tema", "Taller Big Data", "Evaluación"], filas)
     md += "\n## Evaluación (distribución ITLA)\n\n" + md_tabla(["Componente", "Puntos", "Detalle"], C.EVALUACION) + f"\n**Total: {sum(e[1] for e in C.EVALUACION)} puntos.**\n"
     md += "\n## Estado del material\n\n" + md_tabla(["Semana", "Plan", "Presentación (.pptx)", "Canva", "Práctica", "Foro", "Preguntas"],
-                                                     [[f"[semana-{s['n']:02d}](semana-{s['n']:02d}/)", "✅", f"✅ {slides[s['n']]} diap.", "—",
-                                                       "✅" if s.get("practica") else "Proyecto/parcial", "✅", "✅"] for s in C.SEMANAS])
+                                                     [[f"[semana-{s['n']:02d}](semana-{s['n']:02d}/)", "Listo", f"Lista ({slides[s['n']]} diap.)", CANVA.get(s['n'], "Pendiente"),
+                                                       "Lista" if s.get("practica") else "Proyecto/parcial", "Listo", "Listas"] for s in C.SEMANAS])
     md += "\n## Recursos del curso\n\n"
     md += "- [Guía de instalación de Power BI Desktop](recursos/guia-instalacion-power-bi.md) (también en Word y PDF)\n"
     md += "- [Bienvenida y normas del curso](recursos/bienvenida-y-normas.md)\n"
